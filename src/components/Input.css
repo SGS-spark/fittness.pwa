@@ -1,0 +1,85 @@
+/* Glassmorphism Input Styles - Energetic Dark Fitness Theme */
+.glass-input-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+}
+
+.glass-input-label {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #F0F0F0;
+}
+
+.glass-input-required {
+  color: #FF3366;
+  margin-left: 4px;
+}
+
+.glass-input-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.glass-input-icon {
+  position: absolute;
+  left: 16px;
+  color: rgba(240, 240, 240, 0.5);
+  font-size: 1rem;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.glass-input {
+  width: 100%;
+  padding: 14px 16px;
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 12px;
+  color: #F0F0F0;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  outline: none;
+}
+
+.glass-input::placeholder {
+  color: rgba(240, 240, 240, 0.35);
+}
+
+.glass-input:focus {
+  background: rgba(255, 255, 255, 0.09);
+  border-color: rgba(0, 255, 135, 0.4);
+  box-shadow: 0 0 0 3px rgba(0, 255, 135, 0.12);
+}
+
+.glass-input:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.glass-input-container .glass-input-icon + .glass-input {
+  padding-left: 44px;
+}
+
+.glass-input-suffix {
+  position: absolute;
+  right: 16px;
+  color: rgba(240, 240, 240, 0.5);
+  font-size: 0.875rem;
+  pointer-events: none;
+}
+
+.glass-input-container .glass-input:has(+ .glass-input-suffix) {
+  padding-right: 60px;
+}
+
+/* Number input arrows styling */
+.glass-input[type="number"]::-webkit-inner-spin-button,
+.glass-input[type="number"]::-webkit-outer-spin-button {
+  opacity: 1;
+  height: 30px;
+}

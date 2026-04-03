@@ -1,0 +1,293 @@
+/* ActiveSession Component Styles - Energetic Dark Fitness Theme */
+.active-session {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 20px;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* GPS Indicator */
+.active-session__gps-indicator {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 16px;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  transition: all 0.3s ease;
+}
+
+.active-session__gps-indicator--active {
+  background: rgba(0, 255, 135, 0.1);
+  border-color: rgba(0, 255, 135, 0.25);
+}
+
+.active-session__gps-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: rgba(240, 240, 240, 0.4);
+  transition: all 0.3s ease;
+}
+
+.active-session__gps-indicator--active .active-session__gps-dot {
+  background: #00FF87;
+  box-shadow: 0 0 8px rgba(0, 255, 135, 0.5);
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.5;
+    transform: scale(1.2);
+  }
+}
+
+.active-session__gps-text {
+  font-size: 0.875rem;
+  color: rgba(240, 240, 240, 0.6);
+}
+
+.active-session__gps-indicator--active .active-session__gps-text {
+  color: #00FF87;
+}
+
+/* Stopwatch Card */
+.active-session__stopwatch-card {
+  text-align: center;
+  padding: 30px 20px;
+}
+
+.active-session__stopwatch {
+  margin-bottom: 20px;
+}
+
+.active-session__time {
+  font-size: 3.5rem;
+  font-weight: 700;
+  color: #F0F0F0;
+  font-family: 'Courier New', monospace;
+  text-shadow: 0 0 15px rgba(0, 255, 135, 0.4);
+  letter-spacing: 2px;
+}
+
+.active-session__stopwatch-controls {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+}
+
+.active-session__start-btn,
+.active-session__stop-btn {
+  min-width: 120px;
+}
+
+/* Metrics Cards */
+.active-session__metrics {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.active-session__metric-card {
+  text-align: center;
+  padding: 20px 16px;
+}
+
+.active-session__metric-label {
+  display: block;
+  font-size: 0.75rem;
+  color: rgba(240, 240, 240, 0.5);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 8px;
+}
+
+.active-session__metric-value {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #F0F0F0;
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 4px;
+}
+
+.active-session__metric-unit {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: rgba(240, 240, 240, 0.6);
+}
+
+/* Distance Card */
+.active-session__distance-card {
+  text-align: center;
+  padding: 20px;
+}
+
+.active-session__distance-label {
+  display: block;
+  font-size: 0.75rem;
+  color: rgba(240, 240, 240, 0.5);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 8px;
+}
+
+.active-session__distance-value {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #00FF87;
+  text-shadow: 0 0 12px rgba(0, 255, 135, 0.4);
+}
+
+/* Controls Section */
+.active-session__controls {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.active-session__rest-card,
+.active-session__set-card {
+  text-align: center;
+  padding: 20px 16px;
+}
+
+.active-session__rest-label,
+.active-session__set-label {
+  display: block;
+  font-size: 0.75rem;
+  color: rgba(240, 240, 240, 0.5);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 12px;
+}
+
+.active-session__rest-timer {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: center;
+}
+
+.active-session__rest-time {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #FF6B35;
+  font-family: 'Courier New', monospace;
+  text-shadow: 0 0 10px rgba(255, 107, 53, 0.4);
+}
+
+.active-session__set-counter {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: center;
+}
+
+.active-session__set-count {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #00D4FF;
+  text-shadow: 0 0 10px rgba(0, 212, 255, 0.4);
+}
+
+/* Finish Button */
+.active-session__finish-btn {
+  margin-top: 10px;
+}
+
+/* Summary Modal */
+.active-session__summary-card {
+  text-align: center;
+  padding: 30px 20px;
+}
+
+.active-session__summary-title {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #F0F0F0;
+  margin-bottom: 24px;
+  text-shadow: 0 0 15px rgba(0, 255, 135, 0.3);
+}
+
+.active-session__summary-stats {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.active-session__summary-item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 16px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.active-session__summary-label {
+  font-size: 0.75rem;
+  color: rgba(240, 240, 240, 0.5);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.active-session__summary-value {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #F0F0F0;
+}
+
+.active-session__summary-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.active-session__log-btn {
+  width: 100%;
+}
+
+/* Responsive Design */
+@media (max-width: 480px) {
+  .active-session {
+    padding: 16px;
+  }
+
+  .active-session__time {
+    font-size: 2.5rem;
+  }
+
+  .active-session__metric-value {
+    font-size: 1.5rem;
+  }
+
+  .active-session__distance-value {
+    font-size: 2rem;
+  }
+
+  .active-session__set-count {
+    font-size: 2rem;
+  }
+
+  .active-session__rest-time {
+    font-size: 1.5rem;
+  }
+
+  .active-session__summary-stats {
+    grid-template-columns: 1fr;
+  }
+}

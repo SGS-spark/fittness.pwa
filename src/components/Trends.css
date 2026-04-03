@@ -1,0 +1,49 @@
+/* Trends Component Styles - Energetic Dark Fitness Theme */
+.trends-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.averages-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.average-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 16px;
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.average-value {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #00FF87;
+  margin-bottom: 4px;
+  text-shadow: 0 0 8px rgba(0, 255, 135, 0.3);
+}
+
+.average-label {
+  font-size: 0.75rem;
+  color: rgba(240, 240, 240, 0.5);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .trends-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .averages-grid {
+    grid-template-columns: 1fr;
+  }
+}

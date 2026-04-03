@@ -1,0 +1,80 @@
+/* Data Entry Form Styles - Energetic Dark Fitness Theme */
+.data-entry-form {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.data-entry-form__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.data-entry-form__errors {
+  background: rgba(255, 51, 102, 0.12);
+  border: 1px solid rgba(255, 51, 102, 0.3);
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.data-entry-form__error {
+  color: #FF6688;
+  font-size: 0.875rem;
+  margin: 0;
+  padding: 4px 0;
+}
+
+.data-entry-form__success {
+  background: rgba(0, 255, 135, 0.1);
+  border: 1px solid rgba(0, 255, 135, 0.25);
+  border-radius: 12px;
+  padding: 16px;
+  color: #00FF87;
+  font-size: 0.875rem;
+}
+
+.data-entry-form__calculated {
+  background: rgba(0, 212, 255, 0.08);
+  border: 1px solid rgba(0, 212, 255, 0.2);
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+}
+
+.data-entry-form__distance {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.data-entry-form__distance-label {
+  font-size: 1rem;
+  color: rgba(240, 240, 240, 0.75);
+}
+
+.data-entry-form__distance-value {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #00D4FF;
+  text-shadow: 0 0 10px rgba(0, 212, 255, 0.3);
+}
+
+.data-entry-form__distance-info {
+  font-size: 0.75rem;
+  color: rgba(240, 240, 240, 0.5);
+  margin: 0;
+}
+
+/* Responsive adjustments */
+@media (max-width: 600px) {
+  .data-entry-form__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .data-entry-form__distance-value {
+    font-size: 1.5rem;
+  }
+}

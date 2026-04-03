@@ -1,0 +1,149 @@
+/* Settings Component Styles - Energetic Dark Fitness Theme */
+.settings {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.settings__field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.settings__hint {
+  font-size: 0.75rem;
+  color: rgba(240, 240, 240, 0.5);
+  margin: 0;
+  padding-left: 4px;
+}
+
+.settings__error {
+  background: rgba(255, 51, 102, 0.12);
+  border: 1px solid rgba(255, 51, 102, 0.3);
+  border-radius: 12px;
+  padding: 16px;
+  color: #FF3366;
+  font-size: 0.875rem;
+}
+
+.settings__success {
+  background: rgba(0, 255, 135, 0.1);
+  border: 1px solid rgba(0, 255, 135, 0.25);
+  border-radius: 12px;
+  padding: 16px;
+  color: #00FF87;
+  font-size: 0.875rem;
+}
+
+.settings__info {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.settings__info-title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #F0F0F0;
+  margin: 0 0 12px 0;
+}
+
+.settings__info-text {
+  font-size: 0.875rem;
+  color: rgba(240, 240, 240, 0.75);
+  margin: 0 0 8px 0;
+}
+
+.settings__info-example {
+  font-size: 0.75rem;
+  color: rgba(240, 240, 240, 0.5);
+  margin: 0;
+  font-style: italic;
+}
+
+/* Data Management Section */
+.settings__section {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  padding: 20px;
+  margin-top: 8px;
+}
+
+.settings__section--danger {
+  background: rgba(255, 51, 102, 0.08);
+  border-color: rgba(255, 51, 102, 0.2);
+}
+
+.settings__section-title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #F0F0F0;
+  margin: 0 0 16px 0;
+}
+
+.settings__button-group {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.settings__export-btn,
+.settings__import-btn {
+  flex: 1;
+}
+
+.settings__import-label {
+  flex: 1;
+  display: block;
+}
+
+.settings__import-input {
+  display: none;
+}
+
+/* Nuclear Delete Section */
+.settings__delete-btn {
+  width: 100%;
+}
+
+.settings__delete-confirm {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.settings__delete-warning {
+  font-size: 0.875rem;
+  color: #FF3366;
+  margin: 0;
+  padding: 12px;
+  background: rgba(255, 51, 102, 0.08);
+  border-radius: 8px;
+}
+
+.settings__delete-input {
+  width: 100%;
+}
+
+.settings__delete-actions {
+  display: flex;
+  gap: 12px;
+}
+
+.settings__delete-actions button {
+  flex: 1;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .settings__button-group {
+    flex-direction: column;
+  }
+
+  .settings__delete-actions {
+    flex-direction: column;
+  }
+}

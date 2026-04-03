@@ -1,0 +1,6 @@
+/* App-specific styles */
+/* Most styles are in index.css and component CSS files */
+
+#root {
+  min-height: 100vh;
+}

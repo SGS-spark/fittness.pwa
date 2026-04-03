@@ -1,0 +1,55 @@
+{
+  "name": "Fitness Dashboard",
+  "short_name": "Fitness",
+  "description": "A comprehensive fitness tracking dashboard with workout planning, analytics, and active session tracking",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0a1a",
+  "theme_color": "#00FF87",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "icons": [
+    {
+      "src": "/fitness.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/fitness.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/fitness.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/fitness.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "categories": ["health", "fitness", "lifestyle"],
+  "screenshots": [],
+  "shortcuts": [
+    {
+      "name": "Start Workout",
+      "short_name": "Workout",
+      "description": "Start an active workout session",
+      "url": "/?tab=go",
+      "icons": [{ "src": "/fitness.png", "sizes": "96x96" }]
+    },
+    {
+      "name": "Log Data",
+      "short_name": "Log",
+      "description": "Log your daily fitness data",
+      "url": "/?tab=entry",
+      "icons": [{ "src": "/fitness.png", "sizes": "96x96" }]
+    }
+  ]
+}

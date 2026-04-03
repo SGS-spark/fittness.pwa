@@ -1,0 +1,204 @@
+/* WorkoutTemplateEditor Component Styles - Energetic Dark Fitness Theme */
+.workout-editor {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.workout-editor__error {
+  background: rgba(255, 51, 102, 0.12);
+  border: 1px solid rgba(255, 51, 102, 0.3);
+  border-radius: 12px;
+  padding: 16px;
+  color: #FF6688;
+  font-size: 0.875rem;
+}
+
+.workout-editor__success {
+  background: rgba(0, 255, 135, 0.1);
+  border: 1px solid rgba(0, 255, 135, 0.25);
+  border-radius: 12px;
+  padding: 16px;
+  color: #00FF87;
+  font-size: 0.875rem;
+}
+
+/* Day Selector */
+.workout-editor__days {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.workout-editor__day-btn {
+  padding: 10px 16px;
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  color: rgba(240, 240, 240, 0.75);
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.workout-editor__day-btn:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: #F0F0F0;
+  border-color: rgba(0, 255, 135, 0.25);
+}
+
+.workout-editor__day-btn--active {
+  background: rgba(0, 212, 255, 0.15);
+  border-color: rgba(0, 212, 255, 0.4);
+  color: #00D4FF;
+}
+
+/* Content */
+.workout-editor__content {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.workout-editor__day-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #F0F0F0;
+  margin: 0;
+  text-align: center;
+  text-shadow: 0 0 10px rgba(0, 255, 135, 0.2);
+}
+
+/* Exercise List */
+.workout-editor__exercises {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.workout-editor__no-exercises {
+  text-align: center;
+  color: rgba(240, 240, 240, 0.5);
+  padding: 40px 20px;
+  font-style: italic;
+}
+
+.workout-editor__exercise {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.workout-editor__exercise-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.workout-editor__exercise-number {
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 212, 255, 0.2);
+  border: 1px solid rgba(0, 212, 255, 0.3);
+  border-radius: 50%;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #00D4FF;
+  flex-shrink: 0;
+}
+
+.workout-editor__exercise-name-input {
+  flex: 1;
+}
+
+.workout-editor__remove-btn {
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  font-size: 1.25rem;
+  line-height: 1;
+}
+
+.workout-editor__exercise-details {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.workout-editor__detail-input {
+  width: 100px;
+}
+
+.workout-editor__detail-label {
+  color: rgba(240, 240, 240, 0.5);
+  font-size: 0.875rem;
+}
+
+/* Add Exercise Button */
+.workout-editor__add-btn {
+  margin-top: 8px;
+}
+
+/* Actions */
+.workout-editor__actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+  .workout-editor__days {
+    gap: 6px;
+  }
+
+  .workout-editor__day-btn {
+    padding: 8px 12px;
+    font-size: 0.75rem;
+  }
+
+  .workout-editor__exercise-header {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .workout-editor__exercise-number {
+    align-self: flex-start;
+  }
+
+  .workout-editor__exercise-details {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .workout-editor__detail-input {
+    width: 100%;
+  }
+
+  .workout-editor__detail-label {
+    text-align: center;
+  }
+
+  .workout-editor__actions {
+    flex-direction: column;
+  }
+
+  .workout-editor__actions button {
+    width: 100%;
+  }
+}

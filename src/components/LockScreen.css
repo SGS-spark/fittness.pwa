@@ -1,0 +1,199 @@
+/* LockScreen Styles - Energetic Dark Fitness Theme */
+.lock-screen {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(135deg, #0a0a1a 0%, #0d1b2a 50%, #1b2838 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+}
+
+.lock-screen__container {
+  width: 100%;
+  max-width: 400px;
+  padding: 20px;
+}
+
+.lock-screen__content {
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 24px;
+  padding: 40px 32px;
+  text-align: center;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
+}
+
+.lock-screen__icon {
+  font-size: 3rem;
+  margin-bottom: 16px;
+}
+
+.lock-screen__title {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #F0F0F0;
+  margin: 0 0 8px 0;
+  text-shadow: 0 0 15px rgba(0, 255, 135, 0.2);
+}
+
+.lock-screen__subtitle {
+  font-size: 0.875rem;
+  color: rgba(240, 240, 240, 0.6);
+  margin: 0 0 24px 0;
+}
+
+.lock-screen__dots {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.lock-screen__dot {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.1);
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  transition: all 0.2s ease;
+}
+
+.lock-screen__dot--filled {
+  background: #00FF87;
+  border-color: #00FF87;
+  box-shadow: 0 0 12px rgba(0, 255, 135, 0.5);
+}
+
+.lock-screen__error {
+  color: #FF6688;
+  font-size: 0.875rem;
+  margin: 0 0 16px 0;
+  padding: 8px 12px;
+  background: rgba(255, 51, 102, 0.12);
+  border-radius: 8px;
+}
+
+.lock-screen__numpad {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.lock-screen__key {
+  width: 100%;
+  aspect-ratio: 1;
+  max-width: 80px;
+  margin: 0 auto;
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 50%;
+  color: #F0F0F0;
+  font-size: 1.5rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.lock-screen__key:hover {
+  background: rgba(255, 255, 255, 0.12);
+  border-color: rgba(0, 255, 135, 0.3);
+  transform: scale(1.05);
+}
+
+.lock-screen__key:active {
+  transform: scale(0.95);
+}
+
+.lock-screen__key--empty {
+  visibility: hidden;
+}
+
+.lock-screen__key--delete {
+  background: rgba(255, 51, 102, 0.12);
+  border-color: rgba(255, 51, 102, 0.3);
+  font-size: 1.25rem;
+}
+
+.lock-screen__key--delete:hover {
+  background: rgba(255, 51, 102, 0.2);
+}
+
+.lock-screen__submit {
+  width: 100%;
+  padding: 16px;
+  background: rgba(0, 255, 135, 0.2);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(0, 255, 135, 0.4);
+  border-radius: 12px;
+  color: #F0F0F0;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-bottom: 12px;
+  box-shadow: 0 4px 16px rgba(0, 255, 135, 0.15);
+}
+
+.lock-screen__submit:hover:not(:disabled) {
+  background: rgba(0, 255, 135, 0.3);
+  box-shadow: 0 6px 20px rgba(0, 255, 135, 0.25);
+}
+
+.lock-screen__submit:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.lock-screen__biometric {
+  width: 100%;
+  padding: 14px;
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  color: rgba(240, 240, 240, 0.75);
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.lock-screen__biometric:hover:not(:disabled) {
+  background: rgba(255, 255, 255, 0.1);
+  color: #F0F0F0;
+}
+
+.lock-screen__biometric:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .lock-screen__content {
+    padding: 32px 24px;
+  }
+
+  .lock-screen__title {
+    font-size: 1.5rem;
+  }
+
+  .lock-screen__key {
+    max-width: 70px;
+    font-size: 1.25rem;
+  }
+}

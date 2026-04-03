@@ -1,0 +1,185 @@
+/* VegetarianNutritionLab Component Styles - Energetic Dark Fitness Theme */
+.vegetarian-nutrition-lab {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.vegetarian-nutrition-lab__header {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.vegetarian-nutrition-lab__back-btn {
+  align-self: flex-start;
+  margin-bottom: 8px;
+}
+
+.vegetarian-nutrition-lab__title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #F0F0F0;
+  margin: 0;
+  text-shadow: 0 0 15px rgba(0, 255, 135, 0.2);
+}
+
+.vegetarian-nutrition-lab__subtitle {
+  font-size: 1rem;
+  color: rgba(240, 240, 240, 0.6);
+  margin: 0;
+}
+
+.vegetarian-nutrition-lab__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 20px;
+}
+
+.vegetarian-nutrition-lab__category-card {
+  position: relative;
+  overflow: hidden;
+}
+
+.vegetarian-nutrition-lab__category-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: var(--category-color, #00FF87);
+  border-radius: 20px 20px 0 0;
+}
+
+.vegetarian-nutrition-lab__category-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.vegetarian-nutrition-lab__category-icon {
+  font-size: 1.5rem;
+}
+
+.vegetarian-nutrition-lab__category-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #F0F0F0;
+  margin: 0;
+}
+
+.vegetarian-nutrition-lab__foods-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.vegetarian-nutrition-lab__food-item {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  grid-template-rows: auto auto;
+  gap: 4px 12px;
+  padding: 12px;
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  transition: all 0.2s ease;
+}
+
+.vegetarian-nutrition-lab__food-item:hover {
+  background: rgba(255, 255, 255, 0.07);
+  border-color: rgba(0, 255, 135, 0.15);
+}
+
+.vegetarian-nutrition-lab__food-name {
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: #F0F0F0;
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.vegetarian-nutrition-lab__food-serving {
+  font-size: 0.8125rem;
+  color: rgba(240, 240, 240, 0.5);
+  grid-column: 2;
+  grid-row: 1;
+  text-align: right;
+}
+
+.vegetarian-nutrition-lab__food-nutrients {
+  font-size: 0.75rem;
+  color: rgba(240, 240, 240, 0.4);
+  grid-column: 1 / -1;
+  grid-row: 2;
+}
+
+.vegetarian-nutrition-lab__tips {
+  margin-top: 8px;
+}
+
+.vegetarian-nutrition-lab__tips-card {
+  background: rgba(0, 255, 135, 0.06);
+  border: 1px solid rgba(0, 255, 135, 0.15);
+}
+
+.vegetarian-nutrition-lab__tips-title {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #00FF87;
+  margin: 0 0 12px 0;
+}
+
+.vegetarian-nutrition-lab__tips-list {
+  margin: 0;
+  padding-left: 20px;
+  color: rgba(240, 240, 240, 0.75);
+}
+
+.vegetarian-nutrition-lab__tips-list li {
+  margin-bottom: 8px;
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+.vegetarian-nutrition-lab__tips-list li:last-child {
+  margin-bottom: 0;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .vegetarian-nutrition-lab {
+    padding: 16px;
+  }
+
+  .vegetarian-nutrition-lab__title {
+    font-size: 1.5rem;
+  }
+
+  .vegetarian-nutrition-lab__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .vegetarian-nutrition-lab__food-item {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+
+  .vegetarian-nutrition-lab__food-serving {
+    text-align: left;
+    grid-column: 1;
+    grid-row: 2;
+  }
+
+  .vegetarian-nutrition-lab__food-nutrients {
+    grid-row: 3;
+  }
+}
